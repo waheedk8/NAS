@@ -65,16 +65,21 @@ export default function AboutSection() {
   };
 
   return (
-    <section id="about" className="py-20 bg-muted" data-testid="about-section">
+    <section id="about" className="py-24 bg-gradient-to-br from-slate-50 via-blue-50 to-indigo-50" data-testid="about-section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <Badge variant="outline" className="mb-4">About Our Company</Badge>
-          <h3 className="text-4xl font-bold text-foreground mb-6" data-testid="about-title">
-Leading Technical Excellence in Dubai
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-emerald-600 to-teal-600 text-white px-6 py-2 rounded-full mb-6 shadow-lg">
+            <span className="font-semibold">About Our Company</span>
+          </div>
+          <h3 className="text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight" data-testid="about-title">
+            Leading Technical <span className="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">Excellence</span> in Dubai
           </h3>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Specialized in Mechanical, Electrical & Plumbing works, HVAC installations, building maintenance services, and facility management across Dubai and UAE.
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            Specialized in Mechanical, Electrical & Plumbing works, HVAC installations, building maintenance services, and facility management across Dubai and UAE with uncompromising quality standards.
           </p>
+          <div className="flex justify-center mt-8">
+            <div className="h-1 w-32 bg-gradient-to-r from-emerald-600 to-teal-600 rounded-full"></div>
+          </div>
         </div>
         
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-16">

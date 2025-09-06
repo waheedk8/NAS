@@ -89,82 +89,88 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 bg-white" data-testid="contact-section">
+    <section id="contact" className="py-24 bg-gradient-to-br from-gray-50 via-blue-50 to-indigo-50" data-testid="contact-section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <Badge variant="outline" className="mb-4">Get In Touch</Badge>
-          <h3 className="text-4xl font-bold text-foreground mb-6" data-testid="contact-title">
-            Ready to Start Your Project?
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white px-6 py-2 rounded-full mb-6 shadow-lg">
+            <Send size={16} />
+            <span className="font-semibold">Get In Touch</span>
+          </div>
+          <h3 className="text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight" data-testid="contact-title">
+            Ready to Start Your <span className="bg-gradient-to-r from-blue-600 to-indigo-600 bg-clip-text text-transparent">Project?</span>
           </h3>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Contact our experienced team for a free consultation and detailed quote tailored to your specific MEP requirements.
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            Contact our experienced team for a free consultation and detailed quote tailored to your specific technical requirements.
           </p>
+          <div className="flex justify-center mt-8">
+            <div className="h-1 w-32 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full"></div>
+          </div>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-16">
           {/* Contact Information */}
           <div className="space-y-8">
-            <h4 className="text-2xl font-bold text-foreground mb-6">Contact Information</h4>
+            <h4 className="text-3xl font-bold text-gray-900 mb-8">Contact Information</h4>
             
-            <div className="space-y-6">
-              <div className="flex items-start" data-testid="contact-phone">
-                <div className="text-primary text-2xl mr-4 mt-1">
-                  <Phone size={24} />
+            <div className="space-y-8">
+              <div className="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300" data-testid="contact-phone">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-500 rounded-xl flex items-center justify-center mr-4">
+                  <Phone size={20} className="text-white" />
                 </div>
                 <div>
-                  <h5 className="font-semibold text-foreground mb-1">Phone</h5>
-                  <p className="text-muted-foreground mb-1">+971 553 252 758</p>
-                  <p className="text-sm text-muted-foreground">Available 24/7 for emergencies</p>
+                  <h5 className="font-bold text-gray-900 mb-1">Phone</h5>
+                  <p className="text-gray-700 font-medium mb-1">+971 553 252 758</p>
+                  <p className="text-sm text-gray-500">Available 24/7 for emergencies</p>
                 </div>
               </div>
               
-              <div className="flex items-start" data-testid="contact-email">
-                <div className="text-primary text-2xl mr-4 mt-1">
-                  <Mail size={24} />
+              <div className="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300" data-testid="contact-email">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-green-500 to-emerald-500 rounded-xl flex items-center justify-center mr-4">
+                  <Mail size={20} className="text-white" />
                 </div>
                 <div>
-                  <h5 className="font-semibold text-foreground mb-1">Email</h5>
-                  <p className="text-muted-foreground mb-1">nastechnicalservice@gmail.com</p>
-                  <p className="text-sm text-muted-foreground">Response within 2 hours</p>
+                  <h5 className="font-bold text-gray-900 mb-1">Email</h5>
+                  <p className="text-gray-700 font-medium mb-1">nastechnicalservice@gmail.com</p>
+                  <p className="text-sm text-gray-500">Response within 2 hours</p>
                 </div>
               </div>
               
-              <div className="flex items-start" data-testid="contact-address">
-                <div className="text-primary text-2xl mr-4 mt-1">
-                  <MapPin size={24} />
+              <div className="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300" data-testid="contact-address">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-purple-500 to-violet-500 rounded-xl flex items-center justify-center mr-4">
+                  <MapPin size={20} className="text-white" />
                 </div>
                 <div>
-                  <h5 className="font-semibold text-foreground mb-1">Office</h5>
-                  <p className="text-muted-foreground mb-1">Business Bay, Dubai, UAE</p>
-                  <p className="text-sm text-muted-foreground">Dubai, United Arab Emirates</p>
+                  <h5 className="font-bold text-gray-900 mb-1">Office</h5>
+                  <p className="text-gray-700 font-medium mb-1">Business Bay, Dubai, UAE</p>
+                  <p className="text-sm text-gray-500">Dubai, United Arab Emirates</p>
                 </div>
               </div>
               
-              <div className="flex items-start" data-testid="contact-hours">
-                <div className="text-primary text-2xl mr-4 mt-1">
-                  <Clock size={24} />
+              <div className="flex items-start bg-white p-6 rounded-2xl shadow-sm border border-blue-100 hover:shadow-md transition-shadow duration-300" data-testid="contact-hours">
+                <div className="flex-shrink-0 w-12 h-12 bg-gradient-to-r from-orange-500 to-red-500 rounded-xl flex items-center justify-center mr-4">
+                  <Clock size={20} className="text-white" />
                 </div>
                 <div>
-                  <h5 className="font-semibold text-foreground mb-1">Business Hours</h5>
-                  <p className="text-muted-foreground mb-1">Sun - Thu: 8:00 AM - 6:00 PM</p>
-                  <p className="text-muted-foreground mb-1">Friday: 8:00 AM - 12:00 PM</p>
-                  <p className="text-sm text-muted-foreground">Emergency support 24/7</p>
+                  <h5 className="font-bold text-gray-900 mb-1">Business Hours</h5>
+                  <p className="text-gray-700 font-medium mb-1">Sun - Thu: 8:00 AM - 6:00 PM</p>
+                  <p className="text-gray-700 font-medium mb-1">Friday: 8:00 AM - 12:00 PM</p>
+                  <p className="text-sm text-gray-500">Emergency support 24/7</p>
                 </div>
               </div>
             </div>
             
-            <div className="mt-8">
-              <h5 className="font-semibold text-foreground mb-4">Quick Actions</h5>
-              <div className="flex gap-4">
-                <Button asChild data-testid="quick-call-button">
-                  <a href="tel:+971553252758">
-                    <Phone className="mr-2" size={16} />
+            <div className="mt-10">
+              <h5 className="font-bold text-gray-900 mb-6">Quick Actions</h5>
+              <div className="flex flex-col sm:flex-row gap-4">
+                <Button className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-0" asChild data-testid="quick-call-button">
+                  <a href="tel:+971553252758" className="flex items-center justify-center">
+                    <Phone className="mr-3" size={18} />
                     Call Now
                   </a>
                 </Button>
-                <Button variant="secondary" asChild data-testid="quick-email-button">
-                  <a href="mailto:nastechnicalservice@gmail.com">
-                    <Mail className="mr-2" size={16} />
+                <Button variant="outline" className="border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white px-8 py-4 rounded-xl shadow-sm hover:shadow-md transition-all duration-300" asChild data-testid="quick-email-button">
+                  <a href="mailto:nastechnicalservice@gmail.com" className="flex items-center justify-center">
+                    <Mail className="mr-3" size={18} />
                     Send Email
                   </a>
                 </Button>
@@ -173,8 +179,8 @@ export default function ContactSection() {
           </div>
           
           {/* Contact Form */}
-          <Card className="bg-muted p-8">
-            <h4 className="text-2xl font-bold text-foreground mb-6">Request Free Quote</h4>
+          <Card className="bg-white border-0 shadow-2xl rounded-3xl p-8 lg:p-10">
+            <h4 className="text-3xl font-bold text-gray-900 mb-8">Request Free Quote</h4>
             
             <form onSubmit={handleSubmit} className="space-y-6" data-testid="contact-form">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -274,15 +280,15 @@ export default function ContactSection() {
               
               <Button 
                 type="submit" 
-                className="w-full" 
+                className="w-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white py-4 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 border-0 text-lg font-semibold" 
                 disabled={submitContactMutation.isPending}
                 data-testid="submit-button"
               >
-                <Send className="mr-2" size={16} />
+                <Send className="mr-3" size={18} />
                 {submitContactMutation.isPending ? "Sending..." : "Send Message & Get Quote"}
               </Button>
               
-              <p className="text-sm text-muted-foreground">
+              <p className="text-sm text-gray-500 text-center">
                 * Required fields. We'll respond within 2 hours during business hours.
               </p>
             </form>

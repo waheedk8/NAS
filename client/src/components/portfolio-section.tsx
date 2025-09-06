@@ -63,36 +63,41 @@ export default function PortfolioSection() {
   };
 
   return (
-    <section id="portfolio" className="py-20 bg-white" data-testid="portfolio-section">
+    <section id="portfolio" className="py-24 bg-white" data-testid="portfolio-section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="text-center mb-16">
-          <Badge variant="outline" className="mb-4">Our Portfolio</Badge>
-          <h3 className="text-4xl font-bold text-foreground mb-6" data-testid="portfolio-title">
-            Featured Projects
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center gap-2 bg-gradient-to-r from-indigo-600 to-purple-600 text-white px-6 py-2 rounded-full mb-6 shadow-lg">
+            <span className="font-semibold">Our Portfolio</span>
+          </div>
+          <h3 className="text-5xl lg:text-6xl font-black text-gray-900 mb-6 leading-tight" data-testid="portfolio-title">
+            Featured <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Projects</span>
           </h3>
-          <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-            Showcasing our expertise across Dubai and UAE's most prestigious developments. From luxury residentials to complex healthcare facilities.
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+            Showcasing our expertise across Dubai and UAE's most prestigious developments. From luxury residentials to complex technical installations.
           </p>
+          <div className="flex justify-center mt-8">
+            <div className="h-1 w-32 bg-gradient-to-r from-indigo-600 to-purple-600 rounded-full"></div>
+          </div>
         </div>
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {featuredProjects.map((project, index) => (
-            <Card key={index} className="portfolio-item overflow-hidden shadow-lg" data-testid={`portfolio-item-${index}`}>
+            <Card key={index} className="portfolio-item overflow-hidden shadow-xl border-0 rounded-3xl" data-testid={`portfolio-item-${index}`}>
               <img 
                 src={project.image} 
                 alt={project.title}
-                className="w-full h-64 object-cover"
+                className="w-full h-72 object-cover"
               />
-              <CardContent className="p-8">
+              <CardContent className="p-8 lg:p-10">
                 <div className="flex items-center justify-between mb-4">
                   <Badge variant="secondary" className="bg-green-100 text-green-800">
                     {project.status}
                   </Badge>
                   <span className="text-sm text-muted-foreground">{project.category}</span>
                 </div>
-                <h4 className="text-2xl font-bold text-card-foreground mb-2">{project.title}</h4>
-                <p className="text-muted-foreground mb-4">{project.location}</p>
-                <p className="text-muted-foreground mb-6">{project.description}</p>
+                <h4 className="text-2xl lg:text-3xl font-black text-gray-900 mb-3">{project.title}</h4>
+                <p className="text-gray-600 font-medium mb-4">{project.location}</p>
+                <p className="text-gray-600 mb-6 leading-relaxed">{project.description}</p>
                 <div className="mb-6">
                   <h5 className="font-semibold text-card-foreground mb-3">Scope of Work:</h5>
                   <div className="flex flex-wrap gap-2">
