@@ -62,7 +62,7 @@ export default function HeroSection() {
             </span>
             <br />
             <span className="bg-gradient-to-r from-yellow-400 via-orange-400 to-yellow-400 bg-clip-text text-transparent animate-gradient-flow">
-              MEP Contractor
+              Technical Services
             </span>
           </h1>
           
@@ -73,7 +73,7 @@ export default function HeroSection() {
         
         {/* Enhanced Description */}
         <p className="text-xl sm:text-2xl lg:text-3xl mb-12 max-w-4xl mx-auto text-blue-100 leading-relaxed font-light animate-fade-in-up delay-500" data-testid="hero-description">
-          Delivering <span className="font-semibold text-yellow-400">excellence</span> in Mechanical, Electrical & Plumbing solutions across Dubai and UAE for over <span className="font-semibold text-green-400">10 years</span>.
+          Delivering <span className="font-semibold text-yellow-400">excellence</span> in Mechanical, Electrical & Plumbing solutions across Dubai and UAE with <span className="font-semibold text-green-400">premium quality</span> and professional expertise.
         </p>
         
         {/* Enhanced Certifications */}

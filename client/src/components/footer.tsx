@@ -28,10 +28,11 @@ export default function Footer() {
               <div className="bg-gradient-to-r from-blue-500 to-blue-600 p-2 rounded-lg mr-3">
                 <Wrench className="text-white" size={24} />
               </div>
-              <div className="text-2xl font-bold text-white">MEP Dubai</div>
+              <div className="text-2xl font-bold text-white">Nibras Al Sama</div>
+              <div className="text-sm text-gray-300 font-medium">Technical Services LLC</div>
             </div>
             <p className="text-gray-300 mb-6 text-sm leading-relaxed">
-              Dubai's leading MEP contractor delivering excellence in Mechanical, Electrical & Plumbing solutions across the UAE for over 10 years.
+              Premier technical services company delivering excellence in Mechanical, Electrical & Plumbing solutions across Dubai and UAE with uncompromising quality and professionalism.
             </p>
             <div className="flex space-x-4 mb-6">
               <div className="flex items-center text-sm text-gray-300">
@@ -182,7 +183,7 @@ export default function Footer() {
         <div className="border-t border-gray-700 pt-8 mt-8">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © {new Date().getFullYear()} MEP Dubai. All rights reserved. | DEWA Approved Contractor | Dubai Municipality Certified
+              © {new Date().getFullYear()} Nibras Al Sama Technical Services LLC. All rights reserved. | DEWA Approved Contractor | Dubai Municipality Certified
             </div>
             <div className="flex items-center space-x-6">
               <div className="flex items-center text-xs text-gray-400">

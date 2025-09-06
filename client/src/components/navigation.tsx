@@ -45,9 +45,9 @@ export default function Navigation() {
             </div>
             <div className="ml-3">
               <div className="text-2xl font-black bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
-                MEP Dubai
+                Nibras Al Sama
               </div>
-              <div className="text-xs text-gray-500 font-medium -mt-1">DEWA Certified</div>
+              <div className="text-xs text-gray-500 font-medium -mt-1">Technical Services LLC</div>
             </div>
           </div>
           
