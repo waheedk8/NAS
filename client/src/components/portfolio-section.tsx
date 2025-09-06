@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 
 const featuredProjects = [
   {
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    image: "https://images.unsplash.com/photo-1582735689369-4fe89db645fc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     status: "Completed",
     category: "High-Rise Residential",
     title: "Dubai Creek Harbour Residential Tower",
@@ -13,7 +13,7 @@ const featuredProjects = [
     scope: ["MEP Installation", "HVAC Systems", "Electrical Works", "Plumbing"]
   },
   {
-    image: "https://images.unsplash.com/photo-1551190822-a9333d879b1f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    image: "https://images.unsplash.com/photo-1559827260-dc66d52bef19?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     status: "Completed",
     category: "Healthcare Facility",
     title: "Sheikh Khalifa Central Hospital",
@@ -22,7 +22,7 @@ const featuredProjects = [
     scope: ["Medical Gas Systems", "Critical Power", "HVAC", "Specialized Plumbing"]
   },
   {
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     status: "Completed",
     category: "Commercial Complex",
     title: "Wafi Mall Dubai",
@@ -31,7 +31,7 @@ const featuredProjects = [
     scope: ["Commercial MEP", "Retail Fit-out", "HVAC", "Facility Management"]
   },
   {
-    image: "https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
+    image: "https://images.unsplash.com/photo-1607400201889-565b1ee75f8e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80",
     status: "Completed",
     category: "Luxury Residential",
     title: "Noya Villas Project",
